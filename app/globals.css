@@ -1,0 +1,126 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --vw-red: #f72333;
+  --vw-red-dark: #d91827;
+  --vw-ink: #151515;
+  --vw-black: #0e0e0e;
+  --vw-paper: #f7f7f7;
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #fff;
+  color: var(--vw-ink);
+  font-family: var(--font-sans), "Source Sans 3", sans-serif;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--vw-red);
+  color: #fff;
+}
+
+.technical-grid {
+  background-image: linear-gradient(to right, rgba(21, 21, 21, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(21, 21, 21, 0.05) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+.technical-grid-dark {
+  background-image: linear-gradient(to right, rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+.hairline {
+  background: linear-gradient(90deg, transparent, rgba(247, 35, 51, 0.9), transparent);
+}
+
+.reveal {
+  animation: rise 0.7s ease both;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.img-zoom {
+  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.group:hover .img-zoom {
+  transform: scale(1.06);
+}
+
+.hero-watermark {
+  font-size: clamp(5rem, 18vw, 16rem);
+  line-height: 0.8;
+  letter-spacing: 0.08em;
+}
+
+.hero-specimen {
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.16), 0 40px 80px rgba(0, 0, 0, 0.45);
+}
+
+.hero-scan-line {
+  position: absolute;
+  left: 6%;
+  right: 6%;
+  top: 8%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #f72333, transparent);
+  animation: hero-scan 5.5s ease-in-out forwards;
+  pointer-events: none;
+  z-index: 3;
+}
+
+@keyframes hero-scan {
+  0% {
+    top: 8%;
+    opacity: 0;
+  }
+  12% {
+    opacity: 1;
+  }
+  88% {
+    opacity: 1;
+  }
+  100% {
+    top: 90%;
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal,
+  .img-zoom,
+  .group:hover .img-zoom,
+  .hero-scan-line {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+  }
+
+  .hero-scan-line {
+    top: 50%;
+    opacity: 0.55;
+  }
+}
