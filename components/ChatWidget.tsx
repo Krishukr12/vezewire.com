@@ -325,7 +325,7 @@ export function ChatWidget() {
   const [streamingId, setStreamingId] = useState<string | null>(null);
   const [onboarding, setOnboarding] = useState<"loading" | "unknown" | "guest" | "registered">("loading");
   const [firstName, setFirstName] = useState<string | null>(null);
-  const [leadForm, setLeadForm] = useState({ name: "", email: "", consent: false });
+  const [leadForm, setLeadForm] = useState({ name: "", email: "", organization: "", consent: false });
   const [leadError, setLeadError] = useState<string | null>(null);
   const [leadBusy, setLeadBusy] = useState(false);
   const [leadRetry, setLeadRetry] = useState(false);
@@ -453,7 +453,7 @@ export function ChatWidget() {
     setMessages([]);
     setDraft("");
     setFirstName(null);
-    setLeadForm({ name: "", email: "", consent: false });
+    setLeadForm({ name: "", email: "", organization: "", consent: false });
     setLeadError(null);
     setLeadRetry(false);
     setOnboarding("unknown");
@@ -870,6 +870,10 @@ export function ChatWidget() {
 
   async function submitLead(mode: "contact" | "guest") {
     if (leadBusy) return;
+    if (mode === "contact" && !leadForm.organization.trim()) {
+      setLeadError("Enter your organization.");
+      return;
+    }
     setLeadBusy(true);
     setLeadError(null);
     try {
@@ -880,12 +884,12 @@ export function ChatWidget() {
         body: JSON.stringify(
           mode === "guest"
             ? { mode: "guest" }
-            : { name: leadForm.name, email: leadForm.email, consent: leadForm.consent },
+            : { name: leadForm.name, email: leadForm.email, organization: leadForm.organization, consent: leadForm.consent },
         ),
       });
       const payload = (await response.json().catch(() => null)) as ChatApiResponse & { message?: string; status?: string } | null;
       if (!response.ok || !payload?.ok) {
-        setLeadError(payload?.message || payload?.error || "Check the name, email, and consent box.");
+        setLeadError(payload?.message || payload?.error || "Check the name, email, organization, and consent box.");
         return;
       }
       setOnboarding(payload.onboarding === "guest" || payload.onboarding === "registered" ? payload.onboarding : "registered");
@@ -1186,7 +1190,7 @@ export function ChatWidget() {
               <p className="text-sm leading-5 text-vw-ink">
                 {onboarding === "registered"
                   ? "The sales team did not receive these details. You can try again."
-                  : "Add your name and email, or continue as a guest."}
+                  : "Add your name, email, and organization, or continue as a guest."}
               </p>
               <label className="block text-sm font-semibold text-vw-ink" htmlFor={`${panelId}-name`}>
                 Full name
@@ -1208,6 +1212,17 @@ export function ChatWidget() {
                   disabled={!historyReady || leadBusy}
                   autoComplete="email"
                   onChange={(event) => setLeadForm((form) => ({ ...form, email: event.target.value }))}
+                  className="mt-1 w-full border border-vw-line bg-vw-paper px-3 py-2 text-sm font-normal outline-none focus:border-vw-red"
+                />
+              </label>
+              <label className="block text-sm font-semibold text-vw-ink" htmlFor={`${panelId}-organization`}>
+                Organization
+                <input
+                  id={`${panelId}-organization`}
+                  value={leadForm.organization}
+                  disabled={!historyReady || leadBusy}
+                  autoComplete="organization"
+                  onChange={(event) => setLeadForm((form) => ({ ...form, organization: event.target.value }))}
                   className="mt-1 w-full border border-vw-line bg-vw-paper px-3 py-2 text-sm font-normal outline-none focus:border-vw-red"
                 />
               </label>

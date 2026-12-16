@@ -44,6 +44,7 @@ export async function POST(request: Request) {
     mode: payload.mode,
     name: payload.name,
     email: payload.email,
+    organization: payload.organization,
     consent: payload.consent,
     host,
   });

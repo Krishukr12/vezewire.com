@@ -33,6 +33,21 @@ export function validateVisitorName(value: unknown) {
   return { ok: true as const, name, firstName: name.split(" ")[0] };
 }
 
+const ORGANIZATION = /^[\p{L}\p{M}\p{N}][\p{L}\p{M}\p{N} .&'’,\u2019/-]{0,79}$/u;
+
+export function validateVisitorOrganization(value: unknown) {
+  if (value === undefined) return { ok: true as const, organization: undefined };
+  if (typeof value !== "string") return { ok: false as const, error: "Enter your organization." };
+  const organization = value.replace(/\s+/g, " ").trim();
+  if (!organization) return { ok: false as const, error: "Enter your organization." };
+  if (organization.length > 80) return { ok: false as const, error: "Use an organization name of 80 characters or fewer." };
+  if (CONTROL.test(organization) || /[\r\n]/.test(organization) || /[<>]|https?:|script/i.test(organization)) {
+    return { ok: false as const, error: "Enter the organization name you use with customers." };
+  }
+  if (!ORGANIZATION.test(organization)) return { ok: false as const, error: "Enter your organization." };
+  return { ok: true as const, organization };
+}
+
 export function validateVisitorEmail(value: unknown) {
   if (typeof value !== "string") return { ok: false as const, error: "Enter an email address." };
   const email = value.trim().toLowerCase();
@@ -44,11 +59,12 @@ export function validateVisitorEmail(value: unknown) {
   return { ok: true as const, email };
 }
 
-export function buildOnboardingNotice(input: { name: string; email: string; domain: string; submittedAt: string; reference: string }) {
+export function buildOnboardingNotice(input: { name: string; email: string; organization?: string; domain: string; submittedAt: string; reference: string }) {
   const subject = `VezeWire website chat from ${input.name.replace(/[\r\n]+/g, " ")}`;
   const rows: Array<[string, string]> = [
     ["Full Name", input.name],
     ["Email Address", input.email],
+    ...(input.organization ? [["Organization", input.organization] as [string, string]] : []),
     ["Lead Source", "Website AI Chatbot"],
     ["Website Domain", input.domain],
     ["Submission Date and Time", input.submittedAt],
@@ -87,9 +103,27 @@ export function opaqueLeadReference() {
   return `VW-${[...bytes].map((byte) => LEAD_ALPHABET[byte % LEAD_ALPHABET.length]).join("")}`;
 }
 
+function storedContact(input: { name: string; email: string; organization?: string }) {
+  return {
+    name: input.name,
+    email: input.email.toLowerCase(),
+    ...(input.organization ? { organization: input.organization } : {}),
+    enquiryConsent: true as const,
+  };
+}
+
+function storedRequirements(session: ChatSession, input: { name: string; email: string; organization?: string }) {
+  return {
+    ...session.assistantState.requirements,
+    name: input.name,
+    email: input.email,
+    ...(input.organization ? { company: input.organization } : {}),
+  };
+}
+
 export async function registerVisitor(
   session: ChatSession,
-  input: { mode?: unknown; name?: unknown; email?: unknown; consent?: unknown; host?: string | null },
+  input: { mode?: unknown; name?: unknown; email?: unknown; organization?: unknown; consent?: unknown; host?: string | null },
   deps: {
     send?: SalesSend;
     now?: () => Date;
@@ -114,6 +148,8 @@ export async function registerVisitor(
   if (!name.ok) return { ok: false, status: "invalid", message: name.error, retryable: false, session };
   const email = validateVisitorEmail(input.email);
   if (!email.ok) return { ok: false, status: "invalid", message: email.error, retryable: false, session };
+  const organization = validateVisitorOrganization(input.organization);
+  if (!organization.ok) return { ok: false, status: "invalid", message: organization.error, retryable: false, session };
   if (input.consent !== true) {
     return {
       ok: false,
@@ -140,7 +176,7 @@ export async function registerVisitor(
     if (existing) return existing;
   }
 
-  const work = deliverRegistration(session, { name: name.name, email: email.email, host: input.host ?? null }, deps).finally(() => {
+  const work = deliverRegistration(session, { name: name.name, email: email.email, organization: organization.organization, host: input.host ?? null }, deps).finally(() => {
     inflight.delete(key);
   });
   if (!deps.isolate) inflight.set(key, work);
@@ -149,7 +185,7 @@ export async function registerVisitor(
 
 async function deliverRegistration(
   session: ChatSession,
-  input: { name: string; email: string; host: string | null },
+  input: { name: string; email: string; organization?: string; host: string | null },
   deps: {
     send?: SalesSend;
     now?: () => Date;
@@ -173,7 +209,7 @@ async function deliverRegistration(
           ...session.assistantState,
           onboarding: "registered",
           onboardingLead: "sent",
-          sessionContact: { name: input.name, email: input.email.toLowerCase(), enquiryConsent: true },
+          sessionContact: storedContact(input),
         },
       },
     };
@@ -183,6 +219,7 @@ async function deliverRegistration(
   const mail = buildOnboardingNotice({
     name: input.name,
     email: input.email,
+    organization: input.organization,
     domain: websiteDomain(input.host),
     submittedAt,
     reference,
@@ -211,8 +248,8 @@ async function deliverRegistration(
           onboarding: "registered",
           onboardingLead: "failed",
           leadReference: reference,
-          requirements: { ...session.assistantState.requirements, name: input.name, email: input.email },
-          sessionContact: { name: input.name, email: input.email.toLowerCase(), enquiryConsent: true },
+          requirements: storedRequirements(session, input),
+          sessionContact: storedContact(input),
         },
       },
     };
@@ -232,8 +269,8 @@ async function deliverRegistration(
         onboarding: "registered",
         onboardingLead: "sent",
         leadReference: reference,
-        requirements: { ...session.assistantState.requirements, name: input.name, email: input.email },
-        sessionContact: { name: input.name, email: input.email.toLowerCase(), enquiryConsent: true },
+        requirements: storedRequirements(session, input),
+        sessionContact: storedContact(input),
       },
     },
   };

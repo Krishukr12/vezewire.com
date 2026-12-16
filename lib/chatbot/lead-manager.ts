@@ -186,6 +186,7 @@ function rememberContact(current: AssistantState, requirements: LeadRequirements
     email: nextEmail,
     phone: nextPhone,
     name: statedName || prior?.name || requirements.name,
+    ...(prior?.organization ? { organization: prior.organization } : {}),
     enquiryConsent: declined ? false : granted ? true : prior?.enquiryConsent === true,
   };
 }
@@ -243,6 +244,7 @@ export function decideLead(state: AssistantState | undefined, message: string, i
         email: requirements.email || sessionContact.email,
         phone: requirements.phone || sessionContact.phone,
         name: requirements.name || sessionContact.name,
+        company: requirements.company || sessionContact.organization,
       };
     }
     consent = "granted";
@@ -252,6 +254,7 @@ export function decideLead(state: AssistantState | undefined, message: string, i
       email: requirements.email || sessionContact.email,
       phone: requirements.phone || sessionContact.phone,
       name: requirements.name || sessionContact.name,
+      company: requirements.company || sessionContact.organization,
     };
   }
   const key = leadKey(working);
@@ -389,7 +392,7 @@ export function quotationEnquiryFromState(
     testLabel: input.testLabel,
     transcript: input.transcript,
     detailRows: [
-      ["Organization", state.requirements.company],
+      ["Organization", state.requirements.company || state.sessionContact?.organization],
       ["Job title", state.requirements.jobTitle],
       ["Industry", state.requirements.industry],
       ["Market of interest", state.requirements.market],
@@ -416,7 +419,7 @@ export function quotationEnquiryFromState(
       return [[row[0], value] as [string, string]];
     }),
     enquiryType: state.enquiryType,
-    organization: state.requirements.company,
+    organization: state.requirements.company || state.sessionContact?.organization,
     purpose: enquiryPurpose(state) || undefined,
   };
 }
@@ -467,7 +470,7 @@ export function formatQuotationDraft(state: AssistantState) {
   const displayName = state.sessionContact?.name && state.sessionContact.name.length > (requirements.name?.length ?? 0) ? state.sessionContact.name : requirements.name;
   const customer = [
     filled("Name", displayName),
-    filled("Organization", requirements.company),
+    filled("Organization", requirements.company || state.sessionContact?.organization),
     filled("Job title", requirements.jobTitle),
     email ? `- Email: ${email}` : "",
     filled("Phone", requirements.phone || state.sessionContact?.phone),

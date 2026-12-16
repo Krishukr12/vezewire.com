@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import type { ChatRecord, ChatSession } from "@/lib/chat-store";
-import { buildOnboardingNotice, opaqueLeadReference, registerVisitor, validateVisitorEmail, validateVisitorName } from "@/lib/chatbot/onboarding";
+import { buildOnboardingNotice, opaqueLeadReference, registerVisitor, validateVisitorEmail, validateVisitorName, validateVisitorOrganization } from "@/lib/chatbot/onboarding";
 import { authoritativeReply, parseSseChunk, revealChunks } from "@/lib/chatbot/sse";
 import { emptyAssistantState } from "@/lib/chatbot/types";
 import { localReply } from "@/lib/chatbot/fallback-handler";
@@ -159,6 +159,30 @@ test("visitor name and email validation rejects injection and accepts unicode", 
   assert.equal(validateVisitorEmail("buyer@customer.co.uk").ok, true);
   assert.equal(validateVisitorEmail("bad\r\nBcc:evil@example.com").ok, false);
   assert.equal(validateVisitorEmail("not-an-email").ok, false);
+  assert.equal(validateVisitorOrganization(undefined).ok, true);
+  assert.equal(validateVisitorOrganization("  Apex Industrial Systems  ").ok, true);
+  assert.equal(validateVisitorOrganization("").ok, false);
+  assert.equal(validateVisitorOrganization("Apex\nBcc: evil@example.com").ok, false);
+});
+
+test("an organization is stored and included in the onboarding notice without being required for older calls", async () => {
+  const send = async () => ({ ok: true as const, attempts: 1 });
+  const registered = await registerVisitor(
+    session("12121212-1212-4121-8121-121212121212"),
+    { name: "David Chen", email: "david@example.com", organization: "Harbor Line", consent: true },
+    { send },
+  );
+  assert.equal(registered.status, "sent");
+  assert.equal(registered.session.assistantState.sessionContact?.organization, "Harbor Line");
+  assert.equal(registered.session.assistantState.requirements.company, "Harbor Line");
+  assert.match(registered.mail?.text ?? "", /Organization: Harbor Line/);
+  const previous = await registerVisitor(
+    session("13131313-1313-4131-8131-131313131313"),
+    { name: "David Chen", email: "david@example.com", consent: true },
+    { send },
+  );
+  assert.equal(previous.status, "sent");
+  assert.equal(previous.session.assistantState.sessionContact?.organization, undefined);
 });
 
 test("onboarding notice escapes customer content and keeps a single subject line", () => {

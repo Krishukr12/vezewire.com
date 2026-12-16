@@ -164,6 +164,7 @@ export type SessionContact = {
   email?: string;
   phone?: string;
   name?: string;
+  organization?: string;
   enquiryConsent: boolean;
 };
 
