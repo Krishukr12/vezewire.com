@@ -1,0 +1,360 @@
+{
+  "syncedAt": "2026-12-15T06:10:16.390Z",
+  "hosts": {
+    "vezewire.com": {
+      "ok": true,
+      "keptPrevious": false,
+      "fetched": 20,
+      "indexed": 0
+    },
+    "vezewire.us": {
+      "ok": true,
+      "keptPrevious": false,
+      "fetched": 20,
+      "indexed": 20
+    }
+  },
+  "records": [
+    {
+      "id": "sync-us-2ZXpld2lyZS51cy8",
+      "category": "website",
+      "title": "/",
+      "content": "d displays. View Automotive solutions Global operations Bengaluru MANUFACTURING Folsom, CA US OFFICE MONTHLY CAPACITY 10,000+ units Bengaluru ISO-certified plant Folsom, CA US sales & engineering 25+ Countries served 99.8% Quality pass rate Why VezeWire A manufacturing partner built for OEM programs US representation, ISO-certified production in Bengaluru, and engineering support that procurement managers trust from prototype through volume. ISO Certified Quality ISO 13485:2016 and ISO 9001:2015 certified manufacturing with documented quality systems. Rigorous Testing 100% continuity testing and manual dimension and visual inspection on every assembly. Expert Engineering Dedicated engineering team to support design optimization and manufacturing. Scalable Production From prototype to high-volume manufacturing with consistent quality. End-to-End Process Engineering & Manufacturing Workflo",
+      "sourceUrl": "https://vezewire.us/",
+      "sourceType": "website",
+      "keywords": [],
+      "approvalStatus": null,
+      "lastVerified": null,
+      "level": 2,
+      "confirmRequired": true,
+      "region": "US"
+    },
+    {
+      "id": "sync-us-lyZS51cy9hYm91dA",
+      "category": "website",
+      "title": "/about",
+      "content": "r Locations USA Office US sales, engineering support, and customer service 1780 Creekside Dr #1314 Folsom, CA 95630 India Office State-of-the-art production facility in Bengaluru 22/5, 16th main, Patel Pilla Reddy Road, Hosur Rd, AECS Layout, Singasandra Bengaluru, Karnataka 560068 India Partner with VezeWire Discover how our engineering expertise and manufacturing capabilities can support your product development and production requirements. Contact Us",
+      "sourceUrl": "https://vezewire.us/about",
+      "sourceType": "website",
+      "keywords": [
+        "about"
+      ],
+      "approvalStatus": null,
+      "lastVerified": null,
+      "level": 2,
+      "confirmRequired": false,
+      "region": "US"
+    },
+    {
+      "id": "sync-us-ZS51cy9jb250YWN0",
+      "category": "website",
+      "title": "/contact",
+      "content": "day – Friday, 9:00 AM – 6:00 PM PST USA Office Location 1780 Creekside Dr #1314 Folsom, CA 95630 United States of America India Office Bengaluru, Karnataka India Common Questions How quickly can I get a quote? We provide detailed quotes within 24–48 hours for most standard cable assembly requests. Complex projects may require additional engineering review time. Do you provide engineering support? Yes, our engineering team provides design review, material recommendations, and manufacturing optimization at no additional cost. What are your minimum order quantities? We support prototype quantities from 1 unit to high-volume production runs of 10,000+ units per month. How do I schedule a consultation? Contact us by phone or email to schedule a consultation with our engineering team. We're available Monday–Friday, 9 AM – 6 PM PST.",
+      "sourceUrl": "https://vezewire.us/contact",
+      "sourceType": "website",
+      "keywords": [
+        "contact"
+      ],
+      "approvalStatus": null,
+      "lastVerified": null,
+      "level": 2,
+      "confirmRequired": true,
+      "region": "US"
+    },
+    {
+      "id": "sync-us-ld2lyZS51cy9yZnE",
+      "category": "website",
+      "title": "/rfq",
+      "content": "Request a Quote | VezeWire USA +1 (279) 278-4126 Request a Quote Request a Quote Send drawings. Get a quote in 48 hours. Upload your harness drawings, BOM, or specifications. Our engineering team will respond with a DFM review and detailed quote within one to two business days. By submitting, you agree we may contact you about your request. We don't share your information. Prefer to talk first? Contact our engineering team",
+      "sourceUrl": "https://vezewire.us/rfq",
+      "sourceType": "website",
+      "keywords": [],
+      "approvalStatus": null,
+      "lastVerified": null,
+      "level": 2,
+      "confirmRequired": true,
+      "region": "US"
+    },
+    {
+      "id": "sync-us-jYXBhYmlsaXRpZXM",
+      "category": "website",
+      "title": "/capabilities",
+      "content": "Manufacturing Capabilities | VezeWire USA Capabilities Engineering-Grade Cable Assembly Services Comprehensive manufacturing solutions from prototype to production, backed by rigorous quality control and technical expertise. 01 Custom Cable Assembly Engineered cable solutions for mission-critical OEM applications. Custom specifications High-reliability builds 100% continuity testing Learn More 02 Wire Harness Assembly Custom Wire Harness Manufacturers for Medical, Automotive, Renewable Energy, robotics & Industrial OEMs. OEM-grade quality Advanced routing Overmolding options Learn More 03 Prototype Cable Assembly Rapid prototyping for product development and R&D teams. Fast iteration Engineering support Low minimums Learn More 04 Low Volume Manufacturing Complete box build solutions with cable integration, wiring, assembly, and testing. Scalable solutions Cost-effective Quality focused L",
+      "sourceUrl": "https://vezewire.us/capabilities",
+      "sourceType": "website",
+      "keywords": [
+        "capabilities"
+      ],
+      "approvalStatus": null,
+      "lastVerified": null,
+      "level": 2,
+      "confirmRequired": true,
+      "region": "US"
+    },
+    {
+      "id": "sync-us-YmxlLWFzc2VtYmx5",
+      "category": "website",
+      "title": "/capabilities/custom-cable-assembly",
+      "content": "Custom Cable Assembly Solutions | VezeWire USA Manufacturing Services Custom Cable Assembly Solutions Engineered for Performance. Built for Reliability. Request Quote Manufacturing Custom terminated cable assemblies Service Overview Advanced cable assembly solutions engineered for low, medium, and high-volume production requirements. We specialize in custom cable assemblies for medical devices, automotive electronics, aerospace systems, renewable energy, industrial automation, robotics, and defense applications. Our integrated manufacturing capabilities support complex interconnect solutions, including overmolding, soldering, crimping, shielding, harness braiding, and electromechanical assemblies. From prototype development to full-scale production, we deliver precision-built assemblies backed by rigorous quality standards and comprehensive testing procedures. Types of Cable Harness Solu",
+      "sourceUrl": "https://vezewire.us/capabilities/custom-cable-assembly",
+      "sourceType": "website",
+      "keywords": [
+        "capabilities",
+        "custom",
+        "cable",
+        "assembly"
+      ],
+      "approvalStatus": null,
+      "lastVerified": null,
+      "level": 2,
+      "confirmRequired": false,
+      "region": "US"
+    },
+    {
+      "id": "sync-us-ZXNzLWFzc2VtYmx5",
+      "category": "website",
+      "title": "/capabilities/wire-harness-assembly",
+      "content": "Wire Harness Assembly Manufacturing | VezeWire USA Manufacturing Services Wire Harness Assembly Manufacturing Custom Wire Harness Manufacturers for Medical, Automotive, Renewable Energy, robotics & Industrial OEMs Request Quote Manufacturing Multi-branch wire harness build Service Overview Vezewire specializes in custom wire harness manufacturing and cable assembly solutions for OEMs in the medical, automotive, renewable energy, aerospace, defense, and industrial sectors. Our capabilities include complex wire harness assemblies, coaxial cable assemblies, overmolded cable solutions, electromechanical assemblies, and high-reliability interconnect systems. From prototype development to high-volume production, we deliver precision-engineered solutions backed by rigorous quality control, 100% continuity testing, and ISO-certified manufacturing processes. Types of Wire Harness Solutions Custom",
+      "sourceUrl": "https://vezewire.us/capabilities/wire-harness-assembly",
+      "sourceType": "website",
+      "keywords": [
+        "capabilities",
+        "wire",
+        "harness",
+        "assembly"
+      ],
+      "approvalStatus": null,
+      "lastVerified": null,
+      "level": 2,
+      "confirmRequired": true,
+      "region": "US"
+    },
+    {
+      "id": "sync-us-hbnVmYWN0dXJpbmc",
+      "category": "website",
+      "title": "/capabilities/prototype-manufacturing",
+      "content": "Prototype Cable Assembly Services | VezeWire USA Manufacturing Services Prototype Cable Assembly Services Rapid prototyping for product development and R&D teams Request Quote Manufacturing First-article prototype build Service Overview Rapid prototype cable assembly and wire harness manufacturing services for OEMs, medical device companies, automotive suppliers, industrial equipment manufacturers, and product development teams across the United States. Our prototype manufacturing capabilities accelerate product development through fast-turnaround production, engineering support, and design-for-manufacturing (DFM) expertise. From proof-of-concept builds and functional testing to low-volume production runs, we help customers reduce development cycles, validate designs, and prepare for scalable manufacturing with confidence. On the production line First articles in days. Iterate with engin",
+      "sourceUrl": "https://vezewire.us/capabilities/prototype-manufacturing",
+      "sourceType": "website",
+      "keywords": [
+        "capabilities",
+        "prototype",
+        "manufacturing"
+      ],
+      "approvalStatus": null,
+      "lastVerified": null,
+      "level": 2,
+      "confirmRequired": false,
+      "region": "US"
+    },
+    {
+      "id": "sync-us-YW51ZmFjdHVyaW5n",
+      "category": "website",
+      "title": "/capabilities/low-volume-manufacturing",
+      "content": "Low Volume Cable Manufacturing | VezeWire USA Manufacturing Services Low Volume Cable Manufacturing Low-volume cable assembly manufacturing services for OEMs requiring prototype, pilot, and specialized production runs without high-volume commitments. Request Quote Manufacturing Pilot and low-volume runs Service Overview Low-volume cable assembly and wire harness manufacturing services designed for OEMs, startups, and product development teams that require flexibility, precision, and rapid turnaround. We support medical devices, robotics, industrial automation, automotive electronics, renewable energy systems, aerospace, and defense applications with production volumes tailored to your exact requirements. Whether you're developing next-generation robotic systems, launching a new product, supporting aftermarket demand, or managing specialized equipment programs, our low-volume manufacturin",
+      "sourceUrl": "https://vezewire.us/capabilities/low-volume-manufacturing",
+      "sourceType": "website",
+      "keywords": [
+        "capabilities",
+        "volume",
+        "manufacturing"
+      ],
+      "approvalStatus": null,
+      "lastVerified": null,
+      "level": 2,
+      "confirmRequired": false,
+      "region": "US"
+    },
+    {
+      "id": "sync-us-aWxkLWFzc2VtYmx5",
+      "category": "website",
+      "title": "/capabilities/box-build-assembly",
+      "content": "Box Build Assembly Services | VezeWire USA Manufacturing Services Box Build Assembly Services Complete box build assembly services including electromechanical integration, cable assemblies, wire harness installation, testing, and final system assembly for OEMs across the United States. Request Quote Manufacturing Electromechanical box build Service Overview End-to-end box build assembly and system integration solutions engineered for complex electronic and electromechanical products. From cable assemblies and wire harness installation to mechanical integration, testing, and final packaging, we deliver fully assembled systems ready for deployment across medical, robotics, industrial, renewable energy, automotive, and aerospace applications. On the production line Harness, electronics, and enclosure: integrated and system-tested. Manufacturing Capabilities Complete system assembly and inte",
+      "sourceUrl": "https://vezewire.us/capabilities/box-build-assembly",
+      "sourceType": "website",
+      "keywords": [
+        "capabilities",
+        "build",
+        "assembly"
+      ],
+      "approvalStatus": null,
+      "lastVerified": null,
+      "level": 2,
+      "confirmRequired": false,
+      "region": "US"
+    },
+    {
+      "id": "sync-us-cy9pbmR1c3RyaWVz",
+      "category": "website",
+      "title": "/industries",
+      "content": "Industries We Serve | VezeWire USA Industries Trusted by Leading Industries Specialized cable assembly solutions engineered for the unique requirements of each industry sector. 01 Automotive Power and signal leave the distribution unit, travel as sealed trunks through the chassis, then branch into cabin modules and sensors. 1 Power source 2 Chassis trunk 3 Cabin modules View Solutions 02 Medical Devices Clean-room built cables carry power and data from the device electronics to probes, sensors, and patient-side interfaces. 1 Device console 2 Medical cable 3 Probe / sensor View Solutions 03 Aerospace Shielded harnesses move power and data between the avionics bay, wing systems, and line-replaceable units under strict weight and EMI rules. 1 Avionics bay 2 Shielded trunk 3 LRU / wing View Solutions 04 Robotics High-flex cables ride with the arm, twisting at joints, so power, signal, and ai",
+      "sourceUrl": "https://vezewire.us/industries",
+      "sourceType": "website",
+      "keywords": [
+        "industries"
+      ],
+      "approvalStatus": null,
+      "lastVerified": null,
+      "level": 2,
+      "confirmRequired": false,
+      "region": "US"
+    },
+    {
+      "id": "sync-us-zL2F1dG9tb3RpdmU",
+      "category": "website",
+      "title": "/industries/automotive",
+      "content": "Automotive Cable Assembly Solutions | VezeWire USA Industry Solutions Automotive Cable Assembly Solutions High-Reliability wire harnesses and cable harnesses for automotive and EV applications. Request Industry-Specific Quote Built assembly Vehicle electrical harness Industry Overview Custom wire harnesses and cable assembly solutions engineered for automotive OEMs, Tier 1 suppliers, electric vehicle (EV) manufacturers, and advanced mobility platforms. Designed to meet the demanding performance, durability, and reliability requirements of modern vehicle electrical and electronic systems. VezeWire delivers precision-engineered automotive cable assemblies and wire harnesses for power distribution, battery management systems, infotainment, sensors, lighting, ADAS, and vehicle control applications. Our manufacturing processes are built to support high-performance automotive environments with",
+      "sourceUrl": "https://vezewire.us/industries/automotive",
+      "sourceType": "website",
+      "keywords": [
+        "industries",
+        "automotive"
+      ],
+      "approvalStatus": null,
+      "lastVerified": null,
+      "level": 2,
+      "confirmRequired": false,
+      "region": "US"
+    },
+    {
+      "id": "sync-us-ljYWwtZGV2aWNlcw",
+      "category": "website",
+      "title": "/industries/medical-devices",
+      "content": "Medical Device Cable Assembly Manufacturing | VezeWire USA Industry Solutions Medical Device Cable Assembly & Wire Harness Manufacturing for Healthcare OEMs ISO 13485-certified cable assembly solutions for diagnostic equipment, patient monitoring systems, surgical devices, imaging systems, and advanced healthcare technologies. Request Industry-Specific Quote Built assembly Medical device interconnects Industry Overview Supporting medical innovation through precision-engineered cable assemblies and wire harness solutions for diagnostic, therapeutic, surgical, and patient care equipment. From prototype development to full-scale production, we deliver medical-grade interconnect solutions built for reliability, biocompatibility, regulatory compliance, and long-term performance in demanding healthcare environments. Technical Requirements Regulatory FDA, ISO 13485, IEC 60601 Biocompatibility I",
+      "sourceUrl": "https://vezewire.us/industries/medical-devices",
+      "sourceType": "website",
+      "keywords": [
+        "industries",
+        "medical",
+        "devices"
+      ],
+      "approvalStatus": null,
+      "lastVerified": null,
+      "level": 2,
+      "confirmRequired": true,
+      "region": "US"
+    },
+    {
+      "id": "sync-us-VzL2Flcm9zcGFjZQ",
+      "category": "website",
+      "title": "/industries/aerospace",
+      "content": "Aerospace Cable Assembly Manufacturing | VezeWire USA Industry Solutions Aerospace & Defense Cable Assembly Manufacturing High-reliability aerospace cable assemblies and wire harness solutions engineered for avionics, defense systems, satellites, UAVs, and mission-critical aerospace applications. Request Industry-Specific Quote Built assembly Avionics & defense harness Industry Overview Precision-engineered aerospace cable assemblies and wire harness systems for commercial aviation, military platforms, space programs, and advanced defense technologies. Designed for mission-critical performance, our solutions meet demanding aerospace specifications while ensuring long-term reliability, signal integrity, and environmental resistance. Leveraging advanced manufacturing capabilities and stringent quality assurance processes, we deliver custom cable assembly solutions for avionics, radar syste",
+      "sourceUrl": "https://vezewire.us/industries/aerospace",
+      "sourceType": "website",
+      "keywords": [
+        "industries",
+        "aerospace"
+      ],
+      "approvalStatus": null,
+      "lastVerified": null,
+      "level": 2,
+      "confirmRequired": false,
+      "region": "US"
+    },
+    {
+      "id": "sync-us-aWVzL3JvYm90aWNz",
+      "category": "website",
+      "title": "/industries/robotics",
+      "content": "Robotics Cable Assembly Solutions | VezeWire USA Industry Solutions Robotics Cable Assembly Solutions High-flex robotic cable assemblies and wire harness solutions engineered for industrial automation, robotic arms, autonomous systems, and advanced manufacturing applications. Request Industry-Specific Quote Built assembly Robot dress-pack cabling Industry Overview Precision-engineered robotic cable assemblies and wire harness systems built for industrial automation, robotics manufacturing, warehouse automation, autonomous mobile robots (AMRs), and advanced motion control applications. Designed to perform under continuous movement, our cable solutions provide superior flexibility, durability, and electrical reliability in demanding robotic environments. Leveraging advanced manufacturing capabilities and rigorous quality control, we deliver custom robotics wiring solutions for robotic arms",
+      "sourceUrl": "https://vezewire.us/industries/robotics",
+      "sourceType": "website",
+      "keywords": [
+        "industries",
+        "robotics"
+      ],
+      "approvalStatus": null,
+      "lastVerified": null,
+      "level": 2,
+      "confirmRequired": false,
+      "region": "US"
+    },
+    {
+      "id": "sync-us-YWwtZXF1aXBtZW50",
+      "category": "website",
+      "title": "/industries/industrial-equipment",
+      "content": "Industrial Equipment Cable Assembly | VezeWire USA Industry Solutions Industrial Equipment Cable Assembly Rugged Custom Cable Assemblies for Industrial Automation, Heavy Machinery, Manufacturing Equipment, and Process Control Systems Request Industry-Specific Quote Built assembly Industrial machine interconnects Industry Overview High-performance industrial cable assemblies and wire harness solutions engineered for demanding manufacturing and industrial environments. Designed to withstand extreme temperatures, vibration, moisture, chemicals, and continuous operation, our custom cable assemblies support industrial automation systems, CNC machines, process equipment, material handling systems, control panels, and heavy-duty machinery. With expertise in industrial cable manufacturing, overmolded cable assemblies, power distribution cables, and signal transmission solutions, we help OEMs and",
+      "sourceUrl": "https://vezewire.us/industries/industrial-equipment",
+      "sourceType": "website",
+      "keywords": [
+        "industries",
+        "industrial",
+        "equipment"
+      ],
+      "approvalStatus": null,
+      "lastVerified": null,
+      "level": 2,
+      "confirmRequired": false,
+      "region": "US"
+    },
+    {
+      "id": "sync-us-Rlcnktc3lzdGVtcw",
+      "category": "website",
+      "title": "/industries/ev-battery-systems",
+      "content": "EV & Battery Cable Assembly Manufacturing for EV & Energy Storage Systems | VezeWire USA Industry Solutions EV & Battery Cable Assembly Manufacturing for EV & Energy Storage Systems Custom Power Cable Solutions for Electric Vehicle OEMs, Battery Manufacturers, and Energy Storage Providers Request Industry-Specific Quote Built assembly EV battery power & signal Industry Overview As electric vehicles and energy storage systems continue to evolve, reliable power distribution becomes critical. Our EV battery cable assemblies are engineered to support high-voltage and high-current applications, ensuring safe, efficient, and long-lasting performance in demanding environments. We manufacture custom EV cable harnesses, battery interconnect cables, charging system assemblies, and high-power cable solutions for electric vehicle OEMs, battery manufacturers, charging infrastructure providers, and re",
+      "sourceUrl": "https://vezewire.us/industries/ev-battery-systems",
+      "sourceType": "website",
+      "keywords": [
+        "industries",
+        "battery",
+        "systems"
+      ],
+      "approvalStatus": null,
+      "lastVerified": null,
+      "level": 2,
+      "confirmRequired": false,
+      "region": "US"
+    },
+    {
+      "id": "sync-us-hbC1lcXVpcG1lbnQ",
+      "category": "website",
+      "title": "/industries/agricultural-equipment",
+      "content": "Agricultural Equipment Cable Assembly Manufacturing | VezeWire USA Industry Solutions Agricultural Equipment Cable Assembly Manufacturing Durable Cable Assemblies and Wire Harness Solutions for Agricultural Machinery, Precision Farming Systems, and Off-Highway Equipment Request Industry-Specific Quote Built assembly Ag machinery interconnects Industry Overview Modern agricultural equipment operates in some of the world's harshest environments, requiring cable assemblies that can withstand extreme temperatures, vibration, moisture, dust, chemicals, and continuous field operation. Reliable connectivity is critical for ensuring the performance of tractors, harvesters, sprayers, irrigation systems, and precision agriculture technologies. We manufacture custom agricultural cable assemblies, wire harnesses, sensor cables, power distribution systems, and control wiring solutions for agricultura",
+      "sourceUrl": "https://vezewire.us/industries/agricultural-equipment",
+      "sourceType": "website",
+      "keywords": [
+        "industries",
+        "agricultural",
+        "equipment"
+      ],
+      "approvalStatus": null,
+      "lastVerified": null,
+      "level": 2,
+      "confirmRequired": false,
+      "region": "US"
+    },
+    {
+      "id": "sync-us-L3Bvd2VyLXBhbmVs",
+      "category": "website",
+      "title": "/industries/power-panel",
+      "content": "Power Panel Cable Assembly Solutions | VezeWire USA Industry Solutions Power Panel Cable Assembly Solutions Reliable cable assemblies for power distribution, control panels, switchgear, and industrial electrical systems. Request Industry-Specific Quote Built assembly Panel power & control wiring Industry Overview Power panel cable assemblies are critical for ensuring safe, efficient, and reliable power distribution across industrial facilities, commercial buildings, utility infrastructure, and automation systems. Our custom cable assemblies are engineered for control panels, switchboards, MCC panels, PCC panels, and electrical distribution equipment, delivering dependable performance in demanding environments. Technical Requirements Wire MTW, TFFN, THHN Current High-current configs Termination Ferrules, ring/spade lugs Voltage Up to 1000V AC Get Expert Consultation Discuss your industry-",
+      "sourceUrl": "https://vezewire.us/industries/power-panel",
+      "sourceType": "website",
+      "keywords": [
+        "industries",
+        "power",
+        "panel"
+      ],
+      "approvalStatus": null,
+      "lastVerified": null,
+      "level": 2,
+      "confirmRequired": false,
+      "region": "US"
+    },
+    {
+      "id": "sync-us-ZS51cy9xdWFsaXR5",
+      "category": "website",
+      "title": "/quality",
+      "content": "Quality & Compliance | VezeWire USA Quality Quality you can audit. Every assembly runs the same disciplined manufacturing and quality process: documented, traceable, and built to the standard your program requires. Certifications ISO 13485:2016 and ISO 9001:2015 certification documentation. Learn more Testing Capabilities 100% continuity testing and manual dimension and visual inspection. Learn more Manufacturing Process Disciplined process from drawing review through final lot release. Learn more",
+      "sourceUrl": "https://vezewire.us/quality",
+      "sourceType": "website",
+      "keywords": [
+        "quality"
+      ],
+      "approvalStatus": null,
+      "lastVerified": null,
+      "level": 2,
+      "confirmRequired": true,
+      "region": "US"
+    }
+  ]
+}

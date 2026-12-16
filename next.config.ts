@@ -2,6 +2,9 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
+  outputFileTracingIncludes: {
+    "/api/chat": ["./knowledge/vezewire/**/*"],
+  },
   poweredByHeader: false,
   images: {
     formats: ["image/avif", "image/webp"],

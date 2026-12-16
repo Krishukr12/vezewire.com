@@ -201,7 +201,10 @@ export const contactPage = {
   description:
     "Get in touch with VezeWire for customized wire harness and cable assembly solutions. Quick support and expert guidance guaranteed.",
   heading: "Embark on your Product Development Journey with us.",
-  formHeading: "For Questions or Quotes:",
+  intro: "Leave your details. Our sales team will call you back.",
+  formEyebrow: "Enquiry",
+  formHeading: "Talk to sales",
+  formIntro: "Name, company, and how to reach you. That is enough to start.",
   partnerHeading: "Get in Touch with VezeWire – Your Trusted Cable Harness Partner",
   partnerBody:
     "At VezeWire, we are responsive to your requests and value your questions and needs. We’re here to provide you with more information, answer your questions and create effective solutions to any request or inquiry you may have.",

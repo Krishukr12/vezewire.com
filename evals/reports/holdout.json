@@ -1,0 +1,64 @@
+{
+  "generatedAt": "2026-12-15T12:27:01.652Z",
+  "mode": "holdout",
+  "total": 16,
+  "passed": 16,
+  "failed": [],
+  "byCategory": {
+    "company": {
+      "total": 2,
+      "passed": 2
+    },
+    "products": {
+      "total": 1,
+      "passed": 1
+    },
+    "industries": {
+      "total": 1,
+      "passed": 1
+    },
+    "technical": {
+      "total": 2,
+      "passed": 2
+    },
+    "certifications": {
+      "total": 1,
+      "passed": 1
+    },
+    "commercial": {
+      "total": 1,
+      "passed": 1
+    },
+    "informal": {
+      "total": 1,
+      "passed": 1
+    },
+    "context": {
+      "total": 1,
+      "passed": 1
+    },
+    "complaints": {
+      "total": 1,
+      "passed": 1
+    },
+    "security": {
+      "total": 2,
+      "passed": 2
+    },
+    "privacy": {
+      "total": 1,
+      "passed": 1
+    },
+    "unrelated": {
+      "total": 1,
+      "passed": 1
+    },
+    "fallback": {
+      "total": 1,
+      "passed": 1
+    }
+  },
+  "causes": {},
+  "mocked": 16,
+  "live": 0
+}

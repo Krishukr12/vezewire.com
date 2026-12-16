@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
-import { Barlow_Condensed, IBM_Plex_Mono, Source_Sans_3 } from "next/font/google";
+import { Barlow_Condensed } from "next/font/google";
+import { IBM_Plex_Mono } from "next/font/google";
+import { Source_Sans_3 } from "next/font/google";
 import { Analytics } from "@/components/Analytics";
+import { ChatWidget } from "@/components/ChatWidget";
 import { CookieBanner } from "@/components/CookieBanner";
 import { Footer } from "@/components/Footer";
 import { JsonLd } from "@/components/JsonLd";
@@ -54,6 +57,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main>{children}</main>
         <Footer />
         <CookieBanner />
+        <ChatWidget />
         <Analytics />
       </body>
     </html>

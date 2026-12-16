@@ -1,0 +1,28 @@
+{
+  "source": "https://vezewire.com/docs/wire-harnessing-manufacturer-veze-wire.pdf",
+  "pages": 14,
+  "readable": false,
+  "approvalStatus": null,
+  "records": [
+    {
+      "id": "doc-clients-brochure",
+      "category": "document",
+      "title": "Public brochure has no extractable text",
+      "content": "A 14-page public PDF at https://vezewire.com/docs/wire-harnessing-manufacturer-veze-wire.pdf was inspected. Text extraction found no readable company sentences, so specifications, certifications, and contact details inside the file must not be quoted. The file is linked from https://vezewire.com/clients.",
+      "sourceUrl": "https://vezewire.com/docs/wire-harnessing-manufacturer-veze-wire.pdf",
+      "keywords": [
+        "brochure",
+        "pdf",
+        "catalogue",
+        "catalog",
+        "clients-brochure"
+      ],
+      "approvalStatus": null,
+      "lastVerified": null,
+      "level": 3,
+      "confirmRequired": true,
+      "region": "IN",
+      "page": null
+    }
+  ]
+}

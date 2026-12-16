@@ -1,0 +1,13 @@
+{
+  "domains": ["https://vezewire.com", "https://vezewire.us"],
+  "notes": "vezewire.com is the site in this repository. vezewire.us is an approved official domain, but this repository does not contain its pages. Do not treat the two sites as identical.",
+  "documents": [
+    {
+      "id": "doc-public-brochure",
+      "title": "Wire Harnessing Manufacturer - Veze Wire (pdf)",
+      "sourceUrl": "https://vezewire.com/docs/wire-harnessing-manufacturer-veze-wire.pdf",
+      "linkedFrom": "https://vezewire.com/clients",
+      "indexedText": false
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "generatedAt": "2026-12-15T10:39:40.055Z",
+  "mode": "live",
+  "total": 8,
+  "passed": 8,
+  "failed": [],
+  "byCategory": {
+    "company": {
+      "total": 2,
+      "passed": 2
+    },
+    "products": {
+      "total": 1,
+      "passed": 1
+    },
+    "industries": {
+      "total": 1,
+      "passed": 1
+    },
+    "technical": {
+      "total": 1,
+      "passed": 1
+    },
+    "certifications": {
+      "total": 1,
+      "passed": 1
+    },
+    "commercial": {
+      "total": 1,
+      "passed": 1
+    },
+    "informal": {
+      "total": 1,
+      "passed": 1
+    }
+  },
+  "causes": {},
+  "executed": 8,
+  "cap": 8,
+  "model": "gpt-6-luna"
+}

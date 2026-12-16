@@ -6,15 +6,26 @@
     "dev": "next dev --turbopack",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "test": "tsx --test tests/chatbot/*.test.ts",
+    "eval:chatbot": "tsx scripts/eval-chatbot.ts --offline",
+    "eval:chatbot:offline": "tsx scripts/eval-chatbot.ts --offline",
+    "eval:chatbot:live": "tsx scripts/eval-chatbot.ts --live",
+    "eval:chatbot:report": "tsx scripts/eval-chatbot.ts --report",
+    "chat:sync": "tsx scripts/sync-chat-knowledge.ts",
+    "chat:ingest-pdf": "tsx scripts/ingest-chat-pdf.ts",
+    "chat:prune": "tsx scripts/prune-chat-sessions.ts"
   },
   "dependencies": {
+    "@neondatabase/serverless": "^1.2.2",
     "next": "^15.5.3",
+    "nodemailer": "^10.6.7",
     "react": "^19.1.0",
     "react-dom": "^19.1.0"
   },
   "devDependencies": {
     "@types/node": "^22.15.3",
+    "@types/nodemailer": "^8.0.2",
     "@types/react": "^19.1.2",
     "@types/react-dom": "^19.1.2",
     "autoprefixer": "^10.4.21",
@@ -22,6 +33,7 @@
     "eslint-config-next": "^15.5.3",
     "postcss": "^8.5.3",
     "tailwindcss": "^3.4.17",
+    "tsx": "^4.23.16",
     "typescript": "^5.8.3"
   }
 }
